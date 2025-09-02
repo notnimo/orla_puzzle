@@ -5,7 +5,14 @@ import { useState } from "react";
 export default function Home() {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    console.log("Submitted");
+    const correct_code: string = "A";
+    const getUserCode = () =>{
+      const inputElement = document.getElementById("field") as HTMLInputElement;
+      return inputElement.value;
+    }
+    const user_code: string | null | number = getUserCode();
+    if (user_code === correct_code) 
+      window.location.href = "http://localhost:3000/puzzle";
   };
 
   return (
