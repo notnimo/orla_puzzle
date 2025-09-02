@@ -12,7 +12,7 @@ export default function Home() {
     }
     const user_code: string | null | number = getUserCode();
     if (user_code === correct_code) 
-      window.location.href = "http://localhost:3000/puzzle";
+      window.location.href = "http://localhost:3000/solved";
   };
 
   return (
