@@ -5,7 +5,7 @@ import { useState } from "react";
 export default function Home() {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    const correct_code: string = "";
+    const correct_code: string = "Rb2#8462014";
     const secondary_code: number = 3254;
     const getUserCode = () =>{
       const inputElement = document.getElementById("field") as HTMLInputElement;
