@@ -5,7 +5,8 @@ import { useState } from "react";
 export default function Home() {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    const correct_code: string = "A";
+    const correct_code: string = "";
+    const secondary_code: number = 3254;
     const getUserCode = () =>{
       const inputElement = document.getElementById("field") as HTMLInputElement;
       return inputElement.value;
@@ -13,6 +14,8 @@ export default function Home() {
     const user_code: string | null | number = getUserCode();
     if (user_code === correct_code) 
       window.location.href += "/solved";
+    else if (parseInt(user_code) === secondary_code)
+      window.location.href += "/secondary";
   };
 
   return (
